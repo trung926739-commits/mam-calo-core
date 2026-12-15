@@ -1,0 +1,11 @@
+{
+  "name": "mam-calo-core",
+  "version": "1.0.0",
+  "description": "Phần tính toán của app đếm calo Mâm: BMR, TDEE, mục tiêu calo, đạm-tinh bột-béo, nước, BMI châu Á, % mỡ, calo vận động.",
+  "type": "module",
+  "main": "src/mam-core.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "author": "Nguyễn Minh Trung <trungbuilds@gmail.com>",
+  "license": "MIT"
+}
